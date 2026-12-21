@@ -27,7 +27,7 @@ Expected columns include `type`, `title`, `release_year`, `rating`, `duration`, 
 ## Quick start (macOS/Linux)
 ```bash
 git clone <your-repository-url>
-cd netflix-clustering-portfolio
+cd Netflix.project
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
