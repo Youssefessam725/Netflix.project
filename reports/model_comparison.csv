@@ -1,0 +1,2 @@
+model,fit_scope,selected_k,silhouette,davies_bouldin,evaluated_samples,clusters,metric_sample_size,total_clusters,noise_ratio
+K-Means,full dataset; metrics on DBSCAN comparison sample,5,0.12573638558387756,1.9714872745598733,3500,5,3500,5,0.0
